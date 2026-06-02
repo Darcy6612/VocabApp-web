@@ -1,1 +1,1 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/VocabApp/sw.js', { scope: '/VocabApp/' })})}
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/VocabApp-web/sw.js', { scope: '/VocabApp-web/' })})}
